@@ -4,4 +4,3 @@
 - 🌱 Main stack: **NextJS, React, Typescript**
 
 - 📫 email - **oleg@detinkin.ru**
-- 
